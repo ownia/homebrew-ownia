@@ -52,7 +52,7 @@ jobs:
               version=$(echo "$item" | jq -r '.version.latest')
               echo "bump formula: $name $version"
               extra_args=()
-              if echo "$version" | grep -qiE '(alpha|beta|rc|dev|pre|snapshot|_)'; then
+              if grep -qiE '(alpha|beta|rc|dev|pre|snapshot|_)' <<< "$version"; then
                 echo "version $version is a pre-release, skipping audit"
                 extra_args+=("--no-audit")
               fi
@@ -62,7 +62,7 @@ jobs:
               version=$(echo "$item" | jq -r '.version.latest')
               echo "bump cask: $name $version"
               extra_args=()
-              if echo "$version" | grep -qiE '(alpha|beta|rc|dev|pre|snapshot|_)'; then
+              if grep -qiE '(alpha|beta|rc|dev|pre|snapshot|_)' <<< "$version"; then
                 echo "version $version is a pre-release, skipping audit"
                 extra_args+=("--no-audit")
               fi
