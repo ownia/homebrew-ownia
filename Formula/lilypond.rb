@@ -1,8 +1,8 @@
 class Lilypond < Formula
   desc "Music engraving system"
   homepage "https://lilypond.org"
-  url "https://gitlab.com/lilypond/lilypond/-/archive/v2.27.5/lilypond-v2.27.5.tar.gz"
-  sha256 "d204fd455ae793239c1d701c1dba94d53c8c9f56a06e8be18c8fcfa0919b878f"
+  url "https://gitlab.com/lilypond/lilypond/-/archive/v2.27.6/lilypond-v2.27.6.tar.gz"
+  sha256 "e729c2acdbdb4e6a6099da650119b13625ebdfd19799b02a1e852fdcc3120cfe"
   license all_of: [
     "GPL-3.0-or-later",
     "GPL-3.0-only",
