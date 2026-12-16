@@ -1,6 +1,6 @@
 cask "uefitool" do
-  version "77"
-  sha256 "9e737e49d9851611ce627b7781c35e7251285d6646c811d6bf472f87317727ac"
+  version "78"
+  sha256 "1fd00876a1c9fac7216b7e10a79b915195b373639692612b2517904b527882b0"
 
   url "https://github.com/LongSoft/UEFITool/releases/download/A#{version}/UEFITool_NE_A#{version}_universal_mac.dmg"
   name "UEFITool"
