@@ -15,9 +15,8 @@ class Lilypond < Formula
   ]
 
   bottle do
-    root_url "https://github.com/ownia/homebrew-ownia/releases/download/lilypond-2.27.5"
-    rebuild 1
-    sha256 arm64_tahoe: "e2681513980870e43598736762758c20c82a08b40dcc458b3b5c2b76f8e6292f"
+    root_url "https://github.com/ownia/homebrew-ownia/releases/download/lilypond-2.27.6"
+    sha256 arm64_tahoe: "e6e2b46e444e3681d76a502be1ea3fecf887d3e36894ba1b8a88128b0da7d181"
   end
 
   depends_on "autoconf" => :build
