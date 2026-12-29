@@ -1,8 +1,8 @@
 class Emailconverter < Formula
   desc "Converts email files (eml, msg) to pdf"
   homepage "https://www.whitebyte.info/publications/eml-to-pdf-converter"
-  url "https://github.com/nickrussler/email-to-pdf-converter/releases/download/4.0.1/emailconverter-4.0.1-all.jar"
-  sha256 "3191f62feeeef5fbab20ee6944d06ecb69dd02a38f7be51631b2d716ec6ee73e"
+  url "https://github.com/nickrussler/email-to-pdf-converter/releases/download/4.1.0/emailconverter-4.1.0-all.jar"
+  sha256 "a87eb6cdb9c009a9a43134ed2dc924b397dd663846369c1ec6e46b24fd225060"
   license "Apache-2.0"
 
   bottle do
